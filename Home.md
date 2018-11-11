@@ -1,2 +1,2 @@
 Welcome to the Codility wiki!
-This repo is made to help me keep a track of the code that I write as solutions for Codility lessons solutions in C plus plus. I hope that it helps others to understand the solutions.
+This repo is made to help me keep a track of the code that I write as solutions for Codility lessons in C plus plus. I hope that it helps others to understand the solutions.
